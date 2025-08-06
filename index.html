@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Ma Librairie</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="./burger-menu.svg" id="hamber">
+            <h1>BOFACO LIBRAIRIE</h1>
+            <ul class="nav-link masque">
+                <button class="menu active" data-codes="Accueil">Accueil</button>
+                <button class="menu" data-codes="Livres">Nos Livres</button>
+                <button class="menu" data-codes="Paiement">Paiement</button>
+                <button class="menu" data-codes="Apropos">À Propos</button>
+                <!-- <li><a href="index.html"></a></li>
+                <li><a href="livres.html"></a></li>
+                <li><a href="paiement.html"></a></li>
+                <li><a href="apropos"></a></li> -->
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section" id="Accueil">
+            <h2>Bienvenue à Ma Librairie !</h2>
+            <p>Découvrez notre sélection de livres passionnants.</p>
+            <button class="menu moi" data-codes="Livres" >Voir tous les livres</button>
+        </section>
+
+        <section class="books-list section" id="Livres">
+           <h2>Notre Sélection de Livres</h2>
+           
+            <div id="books-container">
+            </div>
+        </section>
+
+        <section class="section payment-section" id="Paiement">
+             <h2>Finalisez votre achat</h2>
+           
+            <div id="payment-book-details">
+                </div>
+
+            <div id="payment-instructions-content" class="payment-instructions">
+                <p>Veuillez patienter pendant le chargement des instructions de paiement...</p>
+            </div>
+
+            <a href="livres.html" class="button">Retour aux livres</a>
+        </section>
+
+        <section class="section about-section" id="Apropos">
+              <h2>DESCRIPTION DE L'AUTEUR</h2>
+           
+            <div class="carousel-container-about"> <div class="carousel-slide">
+                    <img src="B 1.jpg" alt="Notre espace librairie" class="active">
+                    <img src="B 3.jpg" alt="Notre sélection de livres">
+                    </div>
+            </div>
+
+            <div class="about-content">
+                <img src="B 2.jpg" alt="Image de l'équipe ou de la librairie"> <div>
+                    <h3>MON HISTOIRE ET MA MISSION...</h3>
+                    <p>Je m'appelle Kemo Ansoumane Condé, étudiant à la Faculté des Sciences Techniques, option Économie Statistique Appliquée, et passionné par le partage de connaissances. <br>Ancien élève de Séries Expérimentales, j’ai moi-même traversé les épreuves du baccalauréat guinéen. Fort de cette expérience, j’ai conçu le GUIDE BOFACO-SVT Terminale, un document riche en exercices essentiels et sujets d’annales de 2000 à 2025, soigneusement sélectionnés pour aider les candidats à réussir. <br>Mon objectif : offrir un guide fiable, pratique et accessible, que ce soit en format numérique (PDF) ou imprimé, afin d’accompagner les élèves dans leur préparation sérieuse et confiante. <br> Je suis basé entre Labé et Conakry, ce qui me permet de rester proche de mes clients grâce à plusieurs points de retrait fiables.
+                    </p>
+                    <p>
+                        Nous sélectionnons avec soin chaque ouvrage pour vous offrir une collection variée, allant des classiques intemporels aux dernières nouveautés, en passant par des auteurs locaux prometteurs. Notre engagement est de vous fournir des livres de qualité à des prix abordables, avec un service client toujours à l'écoute de vos besoins.
+                    </p>
+                    <h3>Nos Renseignements Complets</h3>
+                    <div class="contact-info">
+                        <p><strong>Nom de l'Entreprise / Gérant :</strong>BOFACO & frères</p>
+                        <p><strong>Adresse :</strong>CONAKRY-LABE GUINEE</p>
+                        <p><strong>Téléphone (Appels) :</strong> <a href="tel:+224626667502">+224 626667502</a></p>
+                        <p><strong>WhatsApp :</strong> <a href="https://wa.me/224626667502" target="_blank">+224 626667502</a></p>
+                        <p><strong>E-mail :</strong> <a href="mailto:kemoansoumaneconde@gmail.com">kemoansoumaneconde@gmail.com</a></p>
+                        <p><strong>Heures d'ouverture (si applicable) :</strong>7j/7 - 24h/24</p>
+                        <p><strong>Réseaux Sociaux :</strong></p>
+                        <ul>
+                            <li><a href="https://www.facebook.com/share/171EecfpBq/" target="_blank">Facebook</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="book-details section" id="Detail">
+            <div id="book-details-container">
+            </div>
+        </section>
+    </main>
+
+   
+   
+    <footer>
+        <p>&copy; 2025 BOFACO. Tous droits réservés.</p>
+    </footer>
+    <script src="Data.js"></script>
+</body>
+</html>
